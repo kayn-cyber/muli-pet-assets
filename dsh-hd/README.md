@@ -59,3 +59,7 @@ $DSH_HOME/dsh-pet/pet/
 - [透明动画制作流程](https://github.com/PC2005-cloud/dsh-pet/blob/main/MAKE-YOUR-OWN-PET.md)
 
 参考源码版本：`cf3f582aa9dcd0e9af0a3cee13a3e301d2639592`。角色基于用户照片及已确定的暮栗二次元形象，由内置 ImageGen 重新生成；未复制上游鲸鱼娘动画素材。上游代码及素材许可请见其仓库。
+
+## 已知表现与修订
+
+四关键姿势动画的动作连贯性有限，不能等同于连续源视频。关于用户报告的换段变淡以及待机时序修订，见[诊断与修订样片](../dsh-hd-fixes/README.md)。关闭播放器淡入的补丁未自动应用到用户插件。

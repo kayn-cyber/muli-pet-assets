@@ -1,0 +1,14 @@
+{
+  "changes": [
+    "reopen via same half-closed pose",
+    "identical first and last RGBA frame",
+    "longer idle period reduces clip switching frequency"
+  ],
+  "unique_generated_poses": 3,
+  "true_continuous_animation": false,
+  "duration_seconds": 7.72,
+  "first_last_pixels_identical": true,
+  "same_pixels_crossfade_midpoint_alpha": 0.75,
+  "opaque_swap_alpha": 1.0,
+  "patch_applied_to_installed_DSH": false
+}
