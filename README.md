@@ -23,3 +23,9 @@
 最终精灵图 SHA-256：`b02616d5eeeedc1fbf0df14e6d5bb934378b3b6ac1bc977a1e4e84a2440b0dee`
 
 本仓库整理最终采用的生成素材；生活照、包含生活照的参考拼图以及弃用版本保留在本地制作记录中。
+
+## DSH 高清版本
+
+新增 [DSH 高清角色包](dsh-hd/README.md)：1280×720 透明 WebM、十组关键姿势动画、原生 RGBA PNG 母帧及安装说明。角色有效像素高度约为旧运行版的三倍。
+
+![清晰度对比](dsh-hd/preview/resolution-comparison.png)

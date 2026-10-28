@@ -1,0 +1,35 @@
+{
+  "whisperPrompt": "你是桌面上的温柔俏皮小伙伴，说话自然简短，陪主人认真工作，偶尔轻松打个招呼。",
+  "whisperImageEnabled": false,
+  "chatImageEnabled": false,
+  "memes": {},
+  "pets": [{
+    "id": "muli-hd-1",
+    "name": "暮栗·高清",
+    "size": 640,
+    "balanceEnabled": false,
+    "whisperEnabled": false,
+    "workStatusEnabled": true,
+    "fixedEnabled": false,
+    "display": "desktop",
+    "position": {"corner":"bottom-right","marginX":32,"marginY":16}
+  }],
+  "animations": {
+    "idle": ["idle"],
+    "turn": ["turn"],
+    "drag": ["drag"],
+    "clicks": ["wave","jump"],
+    "moves": {
+      "default": {"minDist":60,"maxDist":180,"margin":24,"leadSec":0,"tailSec":0},
+      "actions": [{"name":"run"}]
+    },
+    "categories": [{"id":"日常互动","weight":40,"actions":["wave","jump","think","waiting","review","failed"]}],
+    "events": {
+      "balance": ["idle","wave","review","think","waiting","failed"],
+      "whisper": ["wave","idle"],
+      "workStatus": ["think","think","review","waiting","jump","failed"]
+    }
+  },
+  "animationWeights": {"idle":40,"turn":10,"move":10},
+  "workStatusTexts": [["让我想一想"],["正在认真处理"],["检查一下结果"],["等你确认一下"],["完成啦！"],["遇到一点小问题"]]
+}

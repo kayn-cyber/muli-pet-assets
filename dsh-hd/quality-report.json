@@ -1,0 +1,1084 @@
+{
+  "ok": true,
+  "video_size": [
+    1280,
+    720
+  ],
+  "feet_y": 660,
+  "encoding": "VP9 alpha, lossless codec mode, YUV420 color",
+  "PNG_masters": "native RGBA PNG, no resizing",
+  "actions": [
+    {
+      "name": "idle",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 546581,
+      "sha256": "0ea181bfc5f785121e6b50e9b48c345a49f48d46cca09da71dbbfb1722b55750"
+    },
+    {
+      "name": "wave",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 580625,
+      "sha256": "a779bde810da3ca73c19a2ab6d1e809697475eafe62c7e5fadcd570b8a4abd0f"
+    },
+    {
+      "name": "think",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 552432,
+      "sha256": "88efd72e90b8f489b9e06b92f1821a18033d2b28df77dfb3016e4e9dac3209af"
+    },
+    {
+      "name": "jump",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 538636,
+      "sha256": "27d034d01f01b0e88a7f01fc7f833d7ee8fe6d4a69835970c5004a8919a9f89b"
+    },
+    {
+      "name": "run",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 552766,
+      "sha256": "df5328a20b31846433f57ee00d32cea9134e38db44b3b2c144f66a56f8971fb8"
+    },
+    {
+      "name": "failed",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 520779,
+      "sha256": "5b4a19d06962e8d968cb0134eb16411cb8fd7ec5a2c7a0f4dfaf1f5479a06d92"
+    },
+    {
+      "name": "waiting",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 569065,
+      "sha256": "f2ff3cb0f7e6a6570611a6d1ba6507e6d35ef4a5dceb3c88b8b534cf38effbc8"
+    },
+    {
+      "name": "review",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 553046,
+      "sha256": "d89a3b41994da37b89a751de41e2eb79bf4afaeb28967022d6b07b439103baf3"
+    },
+    {
+      "name": "turn",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 561499,
+      "sha256": "ad4f9ad8089634b254237e0bf04763e73ab19b4fd9f74626b7d0354e98c6a8da"
+    },
+    {
+      "name": "drag",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 600604,
+      "sha256": "00beb5808ca6a569934494669f60fc7af129687b9d898d33b96c3a92b5f6cd56"
+    }
+  ],
+  "extraction": [
+    {
+      "state": "idle",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "native_bbox": [
+            109,
+            49,
+            553,
+            596
+          ],
+          "native_master_size": [
+            448,
+            551
+          ],
+          "scale": 0.9140767824497258,
+          "lift": 0,
+          "frame_bbox": [
+            435,
+            156,
+            845,
+            660
+          ]
+        },
+        {
+          "index": 1,
+          "native_bbox": [
+            708,
+            49,
+            1154,
+            596
+          ],
+          "native_master_size": [
+            450,
+            551
+          ],
+          "scale": 0.9140767824497258,
+          "lift": 0,
+          "frame_bbox": [
+            434,
+            156,
+            845,
+            660
+          ]
+        },
+        {
+          "index": 2,
+          "native_bbox": [
+            106,
+            665,
+            558,
+            1211
+          ],
+          "native_master_size": [
+            456,
+            550
+          ],
+          "scale": 0.9140767824497258,
+          "lift": 0,
+          "frame_bbox": [
+            431,
+            157,
+            848,
+            660
+          ]
+        },
+        {
+          "index": 3,
+          "native_bbox": [
+            709,
+            664,
+            1156,
+            1211
+          ],
+          "native_master_size": [
+            451,
+            551
+          ],
+          "scale": 0.9140767824497258,
+          "lift": 0,
+          "frame_bbox": [
+            434,
+            156,
+            846,
+            660
+          ]
+        }
+      ],
+      "pixels_invented_by_upscaling": false
+    },
+    {
+      "state": "wave",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "native_bbox": [
+            112,
+            34,
+            569,
+            592
+          ],
+          "native_master_size": [
+            461,
+            562
+          ],
+          "scale": 0.8960573476702509,
+          "lift": 0,
+          "frame_bbox": [
+            433,
+            156,
+            846,
+            660
+          ]
+        },
+        {
+          "index": 1,
+          "native_bbox": [
+            689,
+            37,
+            1153,
+            592
+          ],
+          "native_master_size": [
+            468,
+            559
+          ],
+          "scale": 0.8960573476702509,
+          "lift": 0,
+          "frame_bbox": [
+            430,
+            159,
+            849,
+            660
+          ]
+        },
+        {
+          "index": 2,
+          "native_bbox": [
+            99,
+            653,
+            597,
+            1211
+          ],
+          "native_master_size": [
+            502,
+            562
+          ],
+          "scale": 0.8960573476702509,
+          "lift": 0,
+          "frame_bbox": [
+            415,
+            156,
+            865,
+            660
+          ]
+        },
+        {
+          "index": 3,
+          "native_bbox": [
+            698,
+            655,
+            1159,
+            1213
+          ],
+          "native_master_size": [
+            465,
+            562
+          ],
+          "scale": 0.8960573476702509,
+          "lift": 0,
+          "frame_bbox": [
+            431,
+            156,
+            848,
+            660
+          ]
+        }
+      ],
+      "pixels_invented_by_upscaling": false
+    },
+    {
+      "state": "think",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "native_bbox": [
+            125,
+            24,
+            579,
+            593
+          ],
+          "native_master_size": [
+            458,
+            573
+          ],
+          "scale": 0.8787346221441125,
+          "lift": 0,
+          "frame_bbox": [
+            439,
+            156,
+            841,
+            660
+          ]
+        },
+        {
+          "index": 1,
+          "native_bbox": [
+            690,
+            22,
+            1144,
+            593
+          ],
+          "native_master_size": [
+            458,
+            575
+          ],
+          "scale": 0.8787346221441125,
+          "lift": 0,
+          "frame_bbox": [
+            439,
+            155,
+            841,
+            660
+          ]
+        },
+        {
+          "index": 2,
+          "native_bbox": [
+            121,
+            646,
+            588,
+            1221
+          ],
+          "native_master_size": [
+            471,
+            579
+          ],
+          "scale": 0.8787346221441125,
+          "lift": 0,
+          "frame_bbox": [
+            433,
+            151,
+            847,
+            660
+          ]
+        },
+        {
+          "index": 3,
+          "native_bbox": [
+            687,
+            647,
+            1154,
+            1221
+          ],
+          "native_master_size": [
+            471,
+            578
+          ],
+          "scale": 0.8787346221441125,
+          "lift": 0,
+          "frame_bbox": [
+            433,
+            152,
+            847,
+            660
+          ]
+        }
+      ],
+      "pixels_invented_by_upscaling": false
+    },
+    {
+      "state": "jump",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "native_bbox": [
+            117,
+            35,
+            569,
+            593
+          ],
+          "native_master_size": [
+            456,
+            562
+          ],
+          "scale": 0.8960573476702509,
+          "lift": 0,
+          "frame_bbox": [
+            435,
+            156,
+            844,
+            660
+          ]
+        },
+        {
+          "index": 1,
+          "native_bbox": [
+            697,
+            95,
+            1152,
+            591
+          ],
+          "native_master_size": [
+            459,
+            500
+          ],
+          "scale": 0.8960573476702509,
+          "lift": 0,
+          "frame_bbox": [
+            434,
+            212,
+            845,
+            660
+          ]
+        },
+        {
+          "index": 2,
+          "native_bbox": [
+            79,
+            621,
+            628,
+            1142
+          ],
+          "native_master_size": [
+            553,
+            525
+          ],
+          "scale": 0.8960573476702509,
+          "lift": 69.89,
+          "frame_bbox": [
+            392,
+            120,
+            888,
+            590
+          ]
+        },
+        {
+          "index": 3,
+          "native_bbox": [
+            691,
+            662,
+            1149,
+            1206
+          ],
+          "native_master_size": [
+            462,
+            548
+          ],
+          "scale": 0.8960573476702509,
+          "lift": 0,
+          "frame_bbox": [
+            433,
+            169,
+            847,
+            660
+          ]
+        }
+      ],
+      "pixels_invented_by_upscaling": false
+    },
+    {
+      "state": "run",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "native_bbox": [
+            63,
+            45,
+            579,
+            616
+          ],
+          "native_master_size": [
+            520,
+            575
+          ],
+          "scale": 0.8756567425569177,
+          "lift": 0,
+          "frame_bbox": [
+            412,
+            156,
+            867,
+            660
+          ]
+        },
+        {
+          "index": 1,
+          "native_bbox": [
+            668,
+            43,
+            1183,
+            617
+          ],
+          "native_master_size": [
+            519,
+            578
+          ],
+          "scale": 0.8756567425569177,
+          "lift": 0,
+          "frame_bbox": [
+            413,
+            154,
+            867,
+            660
+          ]
+        },
+        {
+          "index": 2,
+          "native_bbox": [
+            59,
+            645,
+            588,
+            1210
+          ],
+          "native_master_size": [
+            533,
+            569
+          ],
+          "scale": 0.8756567425569177,
+          "lift": 0,
+          "frame_bbox": [
+            406,
+            162,
+            873,
+            660
+          ]
+        },
+        {
+          "index": 3,
+          "native_bbox": [
+            678,
+            643,
+            1190,
+            1211
+          ],
+          "native_master_size": [
+            516,
+            572
+          ],
+          "scale": 0.8756567425569177,
+          "lift": 0,
+          "frame_bbox": [
+            414,
+            159,
+            866,
+            660
+          ]
+        }
+      ],
+      "pixels_invented_by_upscaling": false
+    },
+    {
+      "state": "failed",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "native_bbox": [
+            125,
+            20,
+            588,
+            595
+          ],
+          "native_master_size": [
+            467,
+            579
+          ],
+          "scale": 0.8695652173913043,
+          "lift": 0,
+          "frame_bbox": [
+            437,
+            157,
+            843,
+            660
+          ]
+        },
+        {
+          "index": 1,
+          "native_bbox": [
+            693,
+            40,
+            1139,
+            595
+          ],
+          "native_master_size": [
+            450,
+            559
+          ],
+          "scale": 0.8695652173913043,
+          "lift": 0,
+          "frame_bbox": [
+            444,
+            174,
+            835,
+            660
+          ]
+        },
+        {
+          "index": 2,
+          "native_bbox": [
+            129,
+            673,
+            589,
+            1221
+          ],
+          "native_master_size": [
+            464,
+            552
+          ],
+          "scale": 0.8695652173913043,
+          "lift": 0,
+          "frame_bbox": [
+            438,
+            180,
+            841,
+            660
+          ]
+        },
+        {
+          "index": 3,
+          "native_bbox": [
+            676,
+            646,
+            1138,
+            1221
+          ],
+          "native_master_size": [
+            466,
+            579
+          ],
+          "scale": 0.8695652173913043,
+          "lift": 0,
+          "frame_bbox": [
+            437,
+            157,
+            842,
+            660
+          ]
+        }
+      ],
+      "pixels_invented_by_upscaling": false
+    },
+    {
+      "state": "waiting",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "native_bbox": [
+            109,
+            40,
+            558,
+            592
+          ],
+          "native_master_size": [
+            453,
+            556
+          ],
+          "scale": 0.9057971014492754,
+          "lift": 0,
+          "frame_bbox": [
+            435,
+            156,
+            845,
+            660
+          ]
+        },
+        {
+          "index": 1,
+          "native_bbox": [
+            720,
+            48,
+            1173,
+            596
+          ],
+          "native_master_size": [
+            457,
+            552
+          ],
+          "scale": 0.9057971014492754,
+          "lift": 0,
+          "frame_bbox": [
+            433,
+            160,
+            847,
+            660
+          ]
+        },
+        {
+          "index": 2,
+          "native_bbox": [
+            103,
+            662,
+            596,
+            1209
+          ],
+          "native_master_size": [
+            497,
+            551
+          ],
+          "scale": 0.9057971014492754,
+          "lift": 0,
+          "frame_bbox": [
+            415,
+            161,
+            865,
+            660
+          ]
+        },
+        {
+          "index": 3,
+          "native_bbox": [
+            717,
+            654,
+            1177,
+            1209
+          ],
+          "native_master_size": [
+            464,
+            559
+          ],
+          "scale": 0.9057971014492754,
+          "lift": 0,
+          "frame_bbox": [
+            430,
+            154,
+            850,
+            660
+          ]
+        }
+      ],
+      "pixels_invented_by_upscaling": false
+    },
+    {
+      "state": "review",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "native_bbox": [
+            118,
+            31,
+            572,
+            592
+          ],
+          "native_master_size": [
+            458,
+            565
+          ],
+          "scale": 0.8912655971479501,
+          "lift": 0,
+          "frame_bbox": [
+            436,
+            156,
+            844,
+            660
+          ]
+        },
+        {
+          "index": 1,
+          "native_bbox": [
+            688,
+            34,
+            1163,
+            592
+          ],
+          "native_master_size": [
+            479,
+            562
+          ],
+          "scale": 0.8912655971479501,
+          "lift": 0,
+          "frame_bbox": [
+            426,
+            159,
+            853,
+            660
+          ]
+        },
+        {
+          "index": 2,
+          "native_bbox": [
+            138,
+            644,
+            601,
+            1195
+          ],
+          "native_master_size": [
+            467,
+            555
+          ],
+          "scale": 0.8912655971479501,
+          "lift": 0,
+          "frame_bbox": [
+            432,
+            165,
+            848,
+            660
+          ]
+        },
+        {
+          "index": 3,
+          "native_bbox": [
+            709,
+            644,
+            1156,
+            1195
+          ],
+          "native_master_size": [
+            451,
+            555
+          ],
+          "scale": 0.8912655971479501,
+          "lift": 0,
+          "frame_bbox": [
+            439,
+            165,
+            841,
+            660
+          ]
+        }
+      ],
+      "pixels_invented_by_upscaling": false
+    },
+    {
+      "state": "turn",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "native_bbox": [
+            133,
+            37,
+            577,
+            592
+          ],
+          "native_master_size": [
+            448,
+            559
+          ],
+          "scale": 0.9009009009009009,
+          "lift": 0,
+          "frame_bbox": [
+            438,
+            156,
+            842,
+            660
+          ]
+        },
+        {
+          "index": 1,
+          "native_bbox": [
+            684,
+            37,
+            1141,
+            592
+          ],
+          "native_master_size": [
+            461,
+            559
+          ],
+          "scale": 0.9009009009009009,
+          "lift": 0,
+          "frame_bbox": [
+            432,
+            156,
+            847,
+            660
+          ]
+        },
+        {
+          "index": 2,
+          "native_bbox": [
+            134,
+            655,
+            590,
+            1208
+          ],
+          "native_master_size": [
+            460,
+            557
+          ],
+          "scale": 0.9009009009009009,
+          "lift": 0,
+          "frame_bbox": [
+            433,
+            158,
+            847,
+            660
+          ]
+        },
+        {
+          "index": 3,
+          "native_bbox": [
+            682,
+            656,
+            1128,
+            1209
+          ],
+          "native_master_size": [
+            450,
+            557
+          ],
+          "scale": 0.9009009009009009,
+          "lift": 0,
+          "frame_bbox": [
+            437,
+            158,
+            842,
+            660
+          ]
+        }
+      ],
+      "pixels_invented_by_upscaling": false
+    },
+    {
+      "state": "drag",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "native_bbox": [
+            82,
+            40,
+            590,
+            604
+          ],
+          "native_master_size": [
+            512,
+            568
+          ],
+          "scale": 0.8865248226950354,
+          "lift": 50,
+          "frame_bbox": [
+            413,
+            106,
+            867,
+            610
+          ]
+        },
+        {
+          "index": 1,
+          "native_bbox": [
+            682,
+            44,
+            1180,
+            607
+          ],
+          "native_master_size": [
+            502,
+            567
+          ],
+          "scale": 0.8865248226950354,
+          "lift": 50,
+          "frame_bbox": [
+            417,
+            107,
+            862,
+            610
+          ]
+        },
+        {
+          "index": 2,
+          "native_bbox": [
+            82,
+            645,
+            600,
+            1178
+          ],
+          "native_master_size": [
+            522,
+            537
+          ],
+          "scale": 0.8865248226950354,
+          "lift": 50,
+          "frame_bbox": [
+            408,
+            134,
+            871,
+            610
+          ]
+        },
+        {
+          "index": 3,
+          "native_bbox": [
+            681,
+            646,
+            1189,
+            1204
+          ],
+          "native_master_size": [
+            512,
+            562
+          ],
+          "scale": 0.8865248226950354,
+          "lift": 50,
+          "frame_bbox": [
+            413,
+            112,
+            867,
+            610
+          ]
+        }
+      ],
+      "pixels_invented_by_upscaling": false
+    }
+  ]
+}

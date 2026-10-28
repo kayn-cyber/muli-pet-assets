@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "upstream_checks": {
+    "animations": true,
+    "weights": true
+  },
+  "animation_names": [
+    "idle",
+    "turn",
+    "drag",
+    "wave",
+    "jump",
+    "run",
+    "think",
+    "waiting",
+    "review",
+    "failed"
+  ],
+  "all_files_present": true,
+  "work_status_slots": 6
+}
