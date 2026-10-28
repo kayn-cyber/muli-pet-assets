@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "reviewed_artifact": "final/spritesheet-extended.png",
+  "directions": [
+    {"label":"000","expected":"up","observed":"Face pitched upward with chin raised and both irises high.","verdict":"pass","evidence":"Nose/chin sit above the collar; visible underside of chin and upward-facing eye surfaces, feet stay planted."},
+    {"label":"022.5","expected":"up-right","observed":"Raised chin and eyes with slight head yaw screen-right.","verdict":"pass","evidence":"Nose and facial mass shift right of hair center while eye axes and chin point upward."},
+    {"label":"045","expected":"up-right","observed":"Three-quarter rightward face looking above eye level.","verdict":"pass","evidence":"Right-displaced nose/iris mass and raised chin together show both axes."},
+    {"label":"067.5","expected":"up-right","observed":"Rightward three-quarter head with gentle upward gaze.","verdict":"warning","evidence":"Nose extends screen-right, chin remains lifted versus level090; close similarity to045 is subtle but no reversal."},
+    {"label":"090","expected":"right","observed":"Level face aimed to the screen-right.","verdict":"pass","evidence":"Nose tip and dominant visible eye are on right side of head; torso/feet remain front-facing."},
+    {"label":"112.5","expected":"down-right","observed":"Rightward head begins lowering gaze and chin.","verdict":"pass","evidence":"Nose remains on right while eyelids, irises and chin are lower than090."},
+    {"label":"135","expected":"down-right","observed":"Head pitched down while still yawed right.","verdict":"pass","evidence":"More crown visible, chin tucked toward collar and nose/eyes right of head center."},
+    {"label":"157.5","expected":"down-right","observed":"Nearly downward face with remaining slight rightward yaw.","verdict":"pass","evidence":"Low chin and hooded low eyes establish down; nose/eye surface still displaced toward screen-right."},
+    {"label":"180","expected":"down","observed":"Frontal head pitched down with eyes low beneath bangs.","verdict":"pass","evidence":"Symmetric lowered face, prominent crown, chin close to chest and both irises below neutral position."},
+    {"label":"202.5","expected":"down-left","observed":"Lowered head with slight yaw toward screen-left.","verdict":"pass","evidence":"Nose and facial mass shift left while chin stays tucked and eyes remain low."},
+    {"label":"225","expected":"down-left","observed":"Three-quarter left-facing head pitched down.","verdict":"pass","evidence":"Leftward nose/irises and larger visible crown plus lower face plane show both axes."},
+    {"label":"247.5","expected":"down-left","observed":"Leftward face with subtle downward pitch approaching level-left.","verdict":"warning","evidence":"Nose extends left and eye lids/chin sit lower than270; downward component is mild but ordered transition remains coherent."},
+    {"label":"270","expected":"left","observed":"Level face aimed screen-left.","verdict":"pass","evidence":"Nose and dominant eye surface lie to left of head center with unchanged planted torso."},
+    {"label":"292.5","expected":"up-left","observed":"Leftward head begins lifting chin and gaze.","verdict":"pass","evidence":"Nose remains left of center, irises rise and chin exposes more underside than270."},
+    {"label":"315","expected":"up-left","observed":"Leftward three-quarter face looks upward.","verdict":"pass","evidence":"Lifted chin and high irises combine with clearly left-displaced nose and eye mass."},
+    {"label":"337.5","expected":"up-left","observed":"Upward face with remaining leftward yaw.","verdict":"warning","evidence":"Chin and eye surfaces point upward; nose remains left. Similarity to315 is mild and loop returns through frontal up000 without direction reversal."}
+  ],
+  "continuity_review": "Reviewed labeled native-size loop including157.5->180 and337.5->000. Metric area warning at157.5->180 reflects the wider frontal hair/face silhouette after yaw; feet and lower anchor remain fixed and no conspicuous scale or registration pop is visible. Both seams preserve head mechanism and identity. No clipping, accidental alpha holes, whole-character turntable or face disappearance. Intermediate angular similarity accepted only where correct quadrant remains readable."
+}

@@ -1,0 +1,9 @@
+{
+  "mode": "built-in image_gen",
+  "style_revision": "User-provided blue-haired chibi style reference supersedes earlier semi-realistic version.",
+  "base_prompt_summary": "STYLE TRANSFER: woman from three photos, visual style and 1.8-head proportions from blue-haired reference; enormous round head and brown anime eyes, chestnut long hair and bangs, khaki jacket and tiny dark trousers/boots, flat cel shading, transparent background. Do not copy maid outfit or blue hair.",
+  "row_prompt_files": "prompts/rows/*.md",
+  "row_additions": "Actual canonical clothing takes precedence. Preserve enormous head/tiny body and flat cel shading. Use smaller complete figures and large chroma-only gaps. No overlapping hair or canvas-edge clipping.",
+  "identity_reference": "references/identity-and-style.png",
+  "look_reference_bundle": "references/production-reference.png"
+}

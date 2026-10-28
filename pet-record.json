@@ -1,0 +1,10 @@
+{
+  "id": "pet_6ae158bfba6c8191a2fa214d7caf190a",
+  "name": "暮栗",
+  "description": "根据你的生活照定制的二次元Q版分身：深棕长发、棕色大眼、银色耳环与卡其外套，带九种动画和十六个视线方向。",
+  "is_custom": true,
+  "is_active": false,
+  "sprite_sha256": "b02616d5eeeedc1fbf0df14e6d5bb934378b3b6ac1bc977a1e4e84a2440b0dee",
+  "generation_mode": "built-in image_gen",
+  "library_artifact_note": "No Library connector tools were available in this session; creative and QA artifacts preserved in local workspace and deliverable archive."
+}

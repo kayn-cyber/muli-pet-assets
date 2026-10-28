@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "atlas": "C:\\Users\\123\\Documents\\Codex\\2026-10-28\\pets-plugin-work-pets-openai-curated\\work\\muli-anime\\final\\spritesheet-extended.png",
+  "encoded_bytes": 3109976,
+  "sha256": "b02616d5eeeedc1fbf0df14e6d5bb934378b3b6ac1bc977a1e4e84a2440b0dee",
+  "jump": {
+    "idle_baseline": 202,
+    "jump_baselines": [
+      202,
+      192,
+      170,
+      192,
+      202
+    ],
+    "airborne_lift_pixels": 32,
+    "landing_delta_pixels": 0
+  },
+  "look_registration": {
+    "neutral_center_x": 96.0,
+    "look_centers_x": [
+      95.0,
+      93.5,
+      94.5,
+      93.5,
+      93.0,
+      95.0,
+      94.5,
+      94.5,
+      95.0,
+      96.5,
+      97.5,
+      98.5,
+      98.0,
+      95.0,
+      95.0,
+      94.5
+    ],
+    "look_widths": [
+      138,
+      131,
+      129,
+      123,
+      120,
+      122,
+      125,
+      125,
+      138,
+      131,
+      133,
+      131,
+      130,
+      132,
+      134,
+      135
+    ],
+    "maximum_center_drift_pixels": 3.0,
+    "maximum_width_ratio": 1.15
+  },
+  "errors": [],
+  "warnings": [
+    "look direction 067.5 accepted with a reviewed warning",
+    "look direction 247.5 accepted with a reviewed warning",
+    "look direction 337.5 accepted with a reviewed warning",
+    "157.5->180 diff is a local outlier (4367 pixels vs neighbor average 2036)",
+    "157.5->180 sprite area ratio is high (1.21)",
+    "337.5->000 diff is a local outlier (3355 pixels vs neighbor average 1855)"
+  ]
+}
